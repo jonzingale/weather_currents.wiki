@@ -1,7 +1,8 @@
 ###Weather Currents documentation and recommended gem versions:
 <p>
 Weather Currents relies on <a href="https://github.com/jashkenas/ruby-processing">RubyProcessing</a>
-(2.6.7 is recommended).<br>Some newer versions give nasty Java errors.
+(2.6.7 is recommended).<br>Some newer versions give nasty Java errors.<br>
+Additionally, you may run into jruby issues. I am using: jruby-1.7.12-complete.
 </p>
 
 <p>
