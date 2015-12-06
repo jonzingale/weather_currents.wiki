@@ -10,8 +10,8 @@ A pretty good tutorial of getting started with ruby processing:<br>
 <a href="https://blog.engineyard.com/2015/getting-started-with-ruby-processing"> getting started with ruby processing</a>
 </p>
 <p>
-Reference to the Processing language can be found here: <a href="https://processing.org/reference/index.html">Reference</a><br>
-The code there is in Java, but much has been implemented<br>
+Reference to the Processing language can be found <a href="https://processing.org/reference/index.html">here.</a><br>
+The native language is Java, but much has been implemented<br>
 in RubyProcessing and the translations are often intuitive.
 </p>
 ####some recommended gem versions include:
