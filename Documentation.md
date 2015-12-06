@@ -14,7 +14,7 @@ Reference to the Processing language can be found here: <a href="https://process
 The code there is in Java, but much has been implemented<br>
 in RubyProcessing and the translations are often intuitive.
 </p>
-####some important gem versions include:
+####some recommended gem versions include:
 <ul>
 <li>mechanize (2.7.3)</li>
 <li>nokogiri (1.6.6.2 java)</li>
