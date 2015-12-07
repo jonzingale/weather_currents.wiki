@@ -6,7 +6,7 @@ Additionally, you may run into jruby issues.<br>I am using: jruby-1.7.12-complet
 </p>
 
 <p>
-A pretty good tutorial of getting started with ruby processing:<br>
+A pretty good tutorial to get started with Ruby Processing:<br>
 <a href="https://blog.engineyard.com/2015/getting-started-with-ruby-processing"> getting started with ruby processing</a>
 </p>
 <p>
