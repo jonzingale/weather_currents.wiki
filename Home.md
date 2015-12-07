@@ -6,8 +6,7 @@ Additionally, you may run into jruby issues.<br>I am using: jruby-1.7.12-complet
 </p>
 
 <p>
-A pretty good tutorial to get started with Ruby Processing:<br>
-<a href="https://blog.engineyard.com/2015/getting-started-with-ruby-processing"> getting started with ruby processing</a>
+A pretty good <a href="https://blog.engineyard.com/2015/getting-started-with-ruby-processing">tutorial</a> to get started with Ruby Processing.
 </p>
 <p>
 Reference to the Processing language can be found <a href="https://processing.org/reference/index.html">here.</a><br>
